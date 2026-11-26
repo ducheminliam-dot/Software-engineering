@@ -300,7 +300,18 @@ footer h3 {
     font-family: "Cormorant Garamond", serif;
     font-size: 1.5rem;
     font-weight: 500;
-    font-style: italic;
+}
+
+.required-note {
+    margin-bottom: 1rem;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.2rem;
+}
+
+.required-note span,
+label span {
+    color: #8b0000;
+    font-weight: bold;
 }
 
 .reservation-section {
