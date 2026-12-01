@@ -85,11 +85,7 @@
             <h2>Contact Us</h2>
             <p class="contact-intro">Please fill out the form below to get in touch with us.</p>
 
-            <form id="contact-form" class="card">
-
-                <div id="form-success" class="form-success" style="display: none;">
-                    Thank you! Your message has been sent successfully. We will get back to you soon.
-                </div>
+            <form class="card">
 
                 <div class="form-group">
                     <label for="contact-name">Name (required, 2–80 characters)</label>
@@ -213,18 +209,6 @@
 
         <p class="copyright">© 2026 La Piazza. All rights reserved.</p>
     </footer>
-
-    <script>
-        const form = document.getElementById("contact-form");
-        const successBox = document.getElementById("form-success");
-
-        form.addEventListener("submit", function (event) {
-            event.preventDefault();
-            successBox.style.display = "block";
-            form.reset();
-            successBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        });
-    </script>
 
 </body>
 
