@@ -4,27 +4,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - La Piazza</title>
+    <title>Reservations & Contact</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header>
+
         <nav>
-            <a href="index.html" class="btn">Home</a>
+            <a href="index.html" class="btn">About Us</a>
             <a href="menu.html" class="btn">Menu</a>
-            <a href="contact.html" class="btn">Contact</a>
+            <a href="gallery.html" class="btn">Gallery</a>
+            <a href="contact.html" class="btn">Reservations & Contact</a>
         </nav>
 
         <div class="hero hero-contact"></div>
+
     </header>
 
     <main>
-        <h1>Contact</h1>
+
+        <h1>Table reservations & Contact</h1>
+
+        <section class="reservation-section">
+            <h2>Table Reservation</h2>
+
+            <div class="reservation-intro">
+                <p>
+                    Reserve your table at La Piazza and enjoy authentic Italian dining experience at La Piazza.
+                    For special requests or additional information, please contact us through our contact form.
+                </p>
+                <p class="required-note">
+                    Fields marked with <span>*</span> are required.
+                </p>
+            </div>
+
+            <form class="reservation-form">
+
+                <label for="name">Full Name<span>*</span></label>
+                <input type="text" id="name" placeholder="Firstname Lastname" required>
+
+                <label for="email">Email Address<span>*</span></label>
+                <input type="email" id="email" placeholder="firstname.lastname@domain.com" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+358404123456">
+
+                <label for="date">Reservation Date<span>*</span></label>
+                <input type="date" id="date" required>
+
+                <label for="time">Reservation Time<span>*</span></label>
+                <input type="time" id="time" required>
+
+                <label for="guests">Number of Guests<span>*</span></label>
+                <select id="guests" required>
+                    <option value="">Select</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                    <option>6+</option>
+                </select>
+
+                <label for="message">Special Requests</label>
+                <textarea id="message" rows="5"></textarea>
+
+                <button type="submit">
+                    Reserve Table
+                </button>
+
+            </form>
+
+        </section>
+
+        <hr class="section-divider">
 
         <section class="contact-section">
-            <h2>Contact us</h2>
+            <h2>Contact Us</h2>
             <p class="contact-intro">Please fill out the form below to get in touch with us.</p>
 
             <form id="contact-form" class="card">
@@ -34,10 +92,10 @@
                 </div>
 
                 <div class="form-group">
-                    <label for="name">Name (required, 2–80 characters)</label>
+                    <label for="contact-name">Name (required, 2–80 characters)</label>
                     <input
                         type="text"
-                        id="name"
+                        id="contact-name"
                         name="name"
                         autocomplete="name"
                         required
@@ -47,10 +105,10 @@
                 </div>
 
                 <div class="form-group">
-                    <label for="email">Email address (required, max 120 characters)</label>
+                    <label for="contact-email">Email address (required, max 120 characters)</label>
                     <input
                         type="email"
-                        id="email"
+                        id="contact-email"
                         name="email"
                         autocomplete="email"
                         required
@@ -59,13 +117,13 @@
                 </div>
 
                 <div class="form-group">
-                    <label for="phone">Phone number (optional)</label>
+                    <label for="contact-phone">Phone number (optional)</label>
                     <p id="phone-help" class="form-help">
                         Enter 7–15 digits, optionally starting with +. Do not use spaces or hyphens. Example: +358401234567.
                     </p>
                     <input
                         type="tel"
-                        id="phone"
+                        id="contact-phone"
                         name="phone"
                         autocomplete="tel"
                         pattern="[+]?[0-9]{7,15}"
@@ -89,21 +147,21 @@
                         <legend class="form-legend">Preferred contact method (required)</legend>
                         <div class="radio-group">
                             <div class="radio-option">
-                                <input type="radio" id="contact-email" name="contact_method" value="email" required>
-                                <label for="contact-email">Email</label>
+                                <input type="radio" id="method-email" name="contact_method" value="email" required>
+                                <label for="method-email">Email</label>
                             </div>
                             <div class="radio-option">
-                                <input type="radio" id="contact-phone" name="contact_method" value="phone" required>
-                                <label for="contact-phone">Phone</label>
+                                <input type="radio" id="method-phone" name="contact_method" value="phone" required>
+                                <label for="method-phone">Phone</label>
                             </div>
                         </div>
                     </fieldset>
                 </div>
 
                 <div class="form-group">
-                    <label for="message">Message (required, 20–1,000 characters)</label>
+                    <label for="contact-message">Message (required, 20–1,000 characters)</label>
                     <textarea
-                        id="message"
+                        id="contact-message"
                         name="message"
                         rows="5"
                         required
@@ -118,11 +176,12 @@
 
             </form>
         </section>
+
     </main>
 
     <footer>
         <div class="footer-container">
-            
+
             <div class="footer-section">
                 <h3>La Piazza</h3>
                 <p>
